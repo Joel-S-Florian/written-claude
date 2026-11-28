@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Consolas, 'Courier New', monospace">
+  <rect width="900" height="430" rx="14" fill="#0d1117"/>
+  <circle cx="28" cy="26" r="6" fill="#ff5f56"/><circle cx="48" cy="26" r="6" fill="#ffbd2e"/><circle cx="68" cy="26" r="6" fill="#27c93f"/>
+  <text x="450" y="31" text-anchor="middle" font-size="13" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif">Universo de ejemplo: El Faro de Ceniza</text>
+
+  <text x="28" y="72" font-size="14" fill="#3fb950">$ written auditar --todos</text>
+  <text x="28" y="96" font-size="13" fill="#f85149">[alta] Ubicuidad imposible: Mara Vell a la vez en El Faro y Puerto Sal  ([s_02] vs [s_03])</text>
+  <text x="28" y="118" font-size="13" fill="#f85149">[alta] Continuidad vital: Kael Vell aparece tras morir  (muerte [s_04], aparición [s_05])</text>
+
+  <text x="28" y="160" font-size="14" fill="#3fb950">$ written relaciones mara</text>
+  <text x="28" y="184" font-size="13" fill="#c9d1d9">  desde Mara Vell: Kael Vell[kael] — hermanos ↔, íntimo, aliado</text>
+  <text x="28" y="206" font-size="13" fill="#c9d1d9">  desde Mara Vell: Orin Tal[orin] — mentor ←, cercano, amistoso</text>
+
+  <text x="28" y="248" font-size="14" fill="#3fb950">$ written donde_esta kael --en "Derrumbe en la Mina"</text>
+  <text x="28" y="272" font-size="13" fill="#c9d1d9">  último registrado: [s_04] 3 | L1 | Mina Vieja | Derrumbe en la Mina: Kael muere…</text>
+  <text x="28" y="294" font-size="13" fill="#c9d1d9">  siguiente: [s_05] 2 | L2 | El Faro | Kael vigila el Faro: Kael hace guardia…</text>
+  <text x="28" y="316" font-size="13" fill="#d29922">  ⚠ Constaba como fallecido desde [s_04] Derrumbe en la Mina</text>
+
+  <text x="28" y="358" font-size="14" fill="#3fb950">$ written camino kael orin</text>
+  <text x="28" y="382" font-size="13" fill="#c9d1d9">  Kael Vell: Orin Tal[orin] — desconfía de →, conocido, hostil</text>
+  <text x="28" y="414" font-size="12" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif">Tiempo con escenas y fechas, relaciones con palabras: nunca números internos.</text>
+</svg>

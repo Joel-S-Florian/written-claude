@@ -2,6 +2,8 @@
 
 Plugin para escribir novelas y sagas con **control determinista**: la verdad del universo vive en archivos (sucesos, personajes, relaciones, lugares), no en la memoria de la IA. En cada mensaje un hook inyecta la línea temporal del libro activo, el grafo de personajes y los documentos relevantes; unas herramientas (`written.py`) consultan y auditan los datos por código.
 
+![Cómo funciona Written](docs/flujo.svg)
+
 ## Requisitos
 - Claude Code (terminal o pestaña Code de Claude Desktop) con un plan que lo incluya.
 - Python 3 en el PATH (`python --version`). Solo usa la biblioteca estándar.
@@ -17,6 +19,10 @@ Plugin para escribir novelas y sagas con **control determinista**: la verdad del
 1. `/nuevo-universo C:\ruta\MiUniverso Mi Universo` crea la estructura.
 2. Abre Claude Code **dentro** de esa carpeta. Fuera de un universo el hook no hace nada.
 3. Escribe normal. Comandos: `/libro L2`, `/auditar`, `/compactar`, `/importar`.
+
+Ejemplo real sobre el universo de `example/` (que trae dos errores plantados, y el auditor los encuentra):
+
+![Ejemplo de uso](docs/ejemplo.svg)
 
 ## Estructura de un universo
 ```
