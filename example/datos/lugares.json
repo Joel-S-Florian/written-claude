@@ -1,0 +1,5 @@
+[
+  {"id": "faro", "nombre": "El Faro", "tipo": "Enclave", "nota": "Costa norte, 3 días a pie de Puerto Sal"},
+  {"id": "puerto", "nombre": "Puerto Sal", "tipo": "Ciudad", "nota": "Costa norte"},
+  {"id": "mina", "nombre": "Mina Vieja", "tipo": "Enclave", "nota": "Sierra, 5 días de Puerto Sal"}
+]

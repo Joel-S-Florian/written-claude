@@ -1,0 +1,9 @@
+{
+  "name": "written",
+  "version": "0.1.0",
+  "description": "Universos narrativos con control determinista: línea temporal, personajes, grafo de relaciones y auditoría de continuidad para Claude Code.",
+  "license": "MIT",
+  "author": {
+    "name": "Joel-S-Florian"
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {"de": "mara", "a": "kael", "tipo": "hermanos", "mutua": true, "cercania": "íntimo", "actitud": "aliado",
+   "estado": "activa", "desde_libro": "L1", "contexto": "Crecieron juntos en el Faro"},
+  {"de": "orin", "a": "mara", "tipo": "mentor", "cercania": "cercano", "actitud": "amistoso",
+   "estado": "activa", "desde_libro": "L1", "contexto": "Le enseñó a leer las mareas"},
+  {"de": "kael", "a": "orin", "tipo": "desconfía de", "cercania": "conocido", "actitud": "hostil",
+   "estado": "activa", "desde_libro": "L1", "desde": "Mara llega al Faro", "hasta": "Derrumbe en la Mina",
+   "contexto": "Cree que Orin oculta algo de la Mina; termina con el derrumbe"},
+  {"de": "orin", "a": "kael", "tipo": "protege en secreto", "cercania": "cercano", "actitud": "amistoso", "visible": false,
+   "estado": "activa", "desde_libro": "L1", "contexto": "Prometió cuidarlo"}
+]

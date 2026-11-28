@@ -1,0 +1,17 @@
+{
+  "name": "written",
+  "owner": {
+    "name": "Joel-S-Florian"
+  },
+  "plugins": [
+    {
+      "name": "written",
+      "source": "./",
+      "description": "Universos narrativos con control determinista: línea temporal, personajes, grafo de relaciones y auditoría de continuidad.",
+      "author": {
+        "name": "Joel-S-Florian"
+      }
+    }
+  ],
+  "description": "Plugins de Written para escritores de universos y sagas."
+}

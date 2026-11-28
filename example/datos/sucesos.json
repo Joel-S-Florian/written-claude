@@ -1,0 +1,20 @@
+[
+  {"id": "s_01", "libros": ["L1"], "escena": "1", "fecha": "413-02", "etiquetas": ["inicio"],
+   "lugar": "faro", "espacio": "Torre norte", "titulo": "Mara llega al Faro",
+   "descripcion": "Mara llega huyendo de Puerto Sal y Orin la acoge.", "personajes": ["mara", "orin"]},
+  {"id": "s_02", "libros": ["L1"], "escena": "2", "etiquetas": ["familia"],
+   "lugar": "faro", "espacio": "Sala de mapas", "titulo": "Reunión en el Faro",
+   "descripcion": "Mara y Kael se reencuentran.", "personajes": ["mara", "kael"]},
+  {"id": "s_03", "libros": ["L2"], "escena": "1", "etiquetas": ["comercio"], "a_la_vez": "s_02",
+   "lugar": "puerto", "espacio": "Muelle 4", "titulo": "Mara negocia en Puerto Sal",
+   "descripcion": "Mara cierra un trato con los gremios (ERROR PLANTADO: choca con s_02).", "personajes": ["mara"]},
+  {"id": "s_04", "libros": ["L1"], "escena": "3", "etiquetas": ["tragedia"],
+   "lugar": "mina", "espacio": "Galería 3", "titulo": "Derrumbe en la Mina",
+   "descripcion": "Kael muere en el derrumbe.", "personajes": ["kael", "orin"], "muere": ["kael"]},
+  {"id": "s_05", "libros": ["L2"], "escena": "2", "etiquetas": ["vigilia"],
+   "lugar": "faro", "espacio": "Torre norte", "titulo": "Kael vigila el Faro",
+   "descripcion": "Kael hace guardia (ERROR PLANTADO: ya murió en s_04).", "personajes": ["kael", "orin"], "despues_de": "s_04"},
+  {"id": "s_06", "libros": ["L2"], "escena": "3", "fecha": "413-05", "etiquetas": ["comercio"],
+   "lugar": "puerto", "espacio": "Muelle 4", "titulo": "Mara vuelve a Puerto Sal",
+   "descripcion": "Mara y Orin cierran el trato.", "personajes": ["mara", "orin"]}
+]
