@@ -18,7 +18,7 @@ Plugin para escribir novelas y sagas con **control determinista**: la verdad del
 ## Uso
 1. `/nuevo-universo C:\ruta\MiUniverso Mi Universo` crea la estructura.
 2. Abre Claude Code **dentro** de esa carpeta. Fuera de un universo el hook no hace nada.
-3. Escribe normal. Comandos: `/libro L2`, `/auditar`, `/compactar`, `/importar`.
+3. Escribe normal. Comandos: `/libro L2`, `/escribir cap-03`, `/auditar`, `/compactar`, `/importar`.
 
 Ejemplo real sobre el universo de `example/` (que trae dos errores plantados, y el auditor los encuentra):
 
